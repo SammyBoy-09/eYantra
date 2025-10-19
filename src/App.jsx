@@ -1,22 +1,21 @@
 import React from 'react';
-import Hero from './components/Hero';
-import AboutCIT from './components/AboutCIT';
-import AboutEYantra from './components/AboutEYantra';
-import OrganizingTeam from './components/OrganizingTeam';
-import EventDetails from './components/EventDetails';
-import Registration from './components/Registration';
-import Footer from './components/Footer';
+import HeroEnhanced from './components/HeroEnhanced';
+import AboutCITEnhanced from './components/AboutCITEnhanced';
+import AboutEYantraEnhanced from './components/AboutEYantraEnhanced';
+import OrganizingTeamEnhanced from './components/OrganizingTeamEnhanced';
+import EventDetailsEnhanced from './components/EventDetailsEnhanced';
+import RegistrationEnhanced from './components/RegistrationEnhanced';
+import FooterEnhanced from './components/FooterEnhanced';
 
 function App() {
   return (
     <div className="min-h-screen bg-white">
-      <Hero />
-      <AboutCIT />
-      <AboutEYantra />
-      <OrganizingTeam />
-      <EventDetails />
-      <Registration />
-      <Footer />
+      <HeroEnhanced />
+      <AboutCITEnhanced />
+      <AboutEYantraEnhanced />
+      <OrganizingTeamEnhanced />
+      <EventDetailsEnhanced />
+      <FooterEnhanced />
     </div>
   );
 }
