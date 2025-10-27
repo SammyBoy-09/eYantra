@@ -6,9 +6,6 @@ const Hero = () => {
   const [typedText, setTypedText] = useState('');
   const [isTypingComplete, setIsTypingComplete] = useState(false);
   const fullText = 'Embedded Systems & Robotics';
-  const { scrollY } = useScroll();
-  const y = useTransform(scrollY, [0, 500], [0, 150]);
-  const opacity = useTransform(scrollY, [0, 300], [1, 0]);
 
   useEffect(() => {
     let index = 0;
@@ -69,7 +66,6 @@ const Hero = () => {
 
       {/* Content */}
       <motion.div
-        style={{ y, opacity }}
         className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 pb-16 sm:pb-24"
         variants={containerVariants}
         initial="hidden"
@@ -195,53 +191,28 @@ const Hero = () => {
                 >
                   Organized By
                 </motion.p>
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
-                  <motion.div 
-                    className="text-center flex-1"
-                    whileHover={{ scale: 1.05 }}
-                  >
-                    <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-2">
-                      Management
-                    </h3>
-                    <p className="text-tech-blue-600 font-semibold text-sm sm:text-base">
-                      Cambridge Institute of Technology North Campus
-                    </p>
-                  </motion.div>
-                  
-                  <div className="flex items-center gap-3 sm:gap-4">
-                    <motion.div
-                      className="hidden sm:block w-px h-16 sm:h-20 bg-gradient-to-b from-transparent via-gray-400 to-transparent"
-                      animate={{ scaleY: [1, 1.2, 1] }}
-                      transition={{ duration: 2, repeat: Infinity }}
-                    />
-                    
-                    <div className="text-xs sm:text-sm text-gray-600 font-medium px-2">
-                      <motion.span
-                        animate={{ opacity: [0.5, 1, 0.5] }}
-                        transition={{ duration: 3, repeat: Infinity }}
-                      >
-                        in association with
-                      </motion.span>
-                    </div>
-                    
-                    <motion.div
-                      className="hidden sm:block w-px h-16 sm:h-20 bg-gradient-to-b from-transparent via-gray-400 to-transparent"
-                      animate={{ scaleY: [1, 1.2, 1] }}
-                      transition={{ duration: 2, repeat: Infinity, delay: 1 }}
+                <div className="flex flex-row items-center justify-center gap-8 sm:gap-12">
+                  {/* CIT NC Logo */}
+                  <div className="w-full max-w-[180px] sm:max-w-[220px] h-auto">
+                    <img 
+                      src="/citnc-logo.png" 
+                      alt="CIT North Campus Logo" 
+                      className="w-full h-auto object-contain"
                     />
                   </div>
                   
-                  <motion.div 
-                    className="text-center flex-1"
-                    whileHover={{ scale: 1.05 }}
-                  >
-                    <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-2">
-                      E-Yantra
-                    </h3>
-                    <p className="text-tech-orange-600 font-semibold text-sm sm:text-base">
-                      Indian Institute of Technology Bombay
-                    </p>
-                  </motion.div>
+                  <div className="text-xs sm:text-sm text-gray-600 font-medium whitespace-nowrap">
+                    in association with
+                  </div>
+                  
+                  {/* E-Yantra IIT Bombay Logo */}
+                  <div className="w-full max-w-[180px] sm:max-w-[220px] h-auto">
+                    <img 
+                      src="/eyantra-logo.png" 
+                      alt="E-Yantra IIT Bombay Logo" 
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
                 </div>
               </div>
             </motion.div>
