@@ -1,5 +1,5 @@
 import React from 'react';
-import HeroEnhanced from './components/HeroEnhanced';
+import HeroWithSpline from './components/HeroWithSpline';
 import AboutCITEnhanced from './components/AboutCITEnhanced';
 import AboutEYantraEnhanced from './components/AboutEYantraEnhanced';
 import OrganizingTeamEnhanced from './components/OrganizingTeamEnhanced';
@@ -10,7 +10,7 @@ import FooterEnhanced from './components/FooterEnhanced';
 function App() {
   return (
     <div className="min-h-screen bg-white">
-      <HeroEnhanced />
+      <HeroWithSpline />
       <AboutCITEnhanced />
       <AboutEYantraEnhanced />
       <OrganizingTeamEnhanced />
